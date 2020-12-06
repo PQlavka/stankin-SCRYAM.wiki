@@ -52,7 +52,7 @@ ABC/XYZ-анализ позволяет разбить данные по про�
 4. Совместить полученные результаты в общей таблице.
 
 ### Сценарий
-![Сценарий ABC-XYZ анализа товаров](https://github.com/PQlavka/stankin-SCRYAM/blob/main/sc-abc-xyz.png)
+![Сценарий ABC-XYZ анализа товаров](https://github.com/PQlavka/stankin-SCRYAM/blob/main/source/algorithm.png)
 
 **Товары/Объекты**
 
